@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm Deepjyoti Majumder
 
 🎓 **MBA in Finance** | 📊 **Analytics Professional** | 📈 **Business & Financial Analyst**
 
@@ -67,7 +67,7 @@ I’m a finance-focused analytics professional with hands-on experience turning 
 
 ## 📬 Let’s Connect
 
-- 💼 LinkedIn: [Your LinkedIn URL]  
-- 📧 Email: [your.email@example.com]  
+- 💼 LinkedIn:  https://www.linkedin.com/in/deepjyotimajumder/
+- 📧 Email: deepjyotimajumder30@gmail.com  
 
 Thanks for stopping by! ⭐ Feel free to explore my repositories and reach out.
